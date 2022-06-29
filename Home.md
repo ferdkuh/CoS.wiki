@@ -1,4 +1,4 @@
-Welcome to the CoS wiki!
+Alles mögliche.
 
 ## Missionen
 - Beweise für Verschwörungen oder Häresie durch Fiona Wachter für Baron [Vargas Vallakovich](#vargas-vallakovich) finden (200gp)
