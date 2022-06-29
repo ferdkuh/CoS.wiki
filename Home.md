@@ -8,11 +8,13 @@ Alles mögliche.
 
 ### Vargas Vallakovich
 <img align="left" src="https://i.redd.it/mbocfz5mdst81.png" width="150">
+He seems ~nice~ happy.
+<br clear="left"/>
+
 <!--
+simpler version, but has text below image:
 [[https://i.redd.it/mbocfz5mdst81.png|width=100px]]
 -->
-
-He seems ~nice~ happy.
 
 ### Fiona Wachter
 ???
