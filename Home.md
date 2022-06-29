@@ -6,6 +6,7 @@ Alles mögliche.
 
 ## Prophezeihung
 Karte           Info
+
 Bettler - 6     verwundeter Elf  - Schätze für dunkle ?? -Schwert aus Licht
 
 Rächer - 1      Schatz im Hause des Drachen in korrumpierten Händen - Symbol der Hoffnung
