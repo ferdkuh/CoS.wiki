@@ -7,9 +7,13 @@ Alles mögliche.
 ## Prophezeihung
 Karte           Info
 Bettler - 6     verwundeter Elf  - Schätze für dunkle ?? -Schwert aus Licht
+
 Rächer - 1      Schatz im Hause des Drachen in korrumpierten Händen - Symbol der Hoffnung
+
 Magier - *      Wissen über das Alte - Turm am See - Name des Magiers/Dieners
+
 Marionette - W  Feind - GEstalt auf dem Balkon blickt lächelnd über ihr verlorenes Land
+
 ??              Allierter - unterhaltsamer Mann mit Affe ist mehr als er scheint
 
 
