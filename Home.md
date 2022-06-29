@@ -7,7 +7,7 @@ Alles mögliche.
 ## NPCs
 
 ### Vargas Vallakovich
-He seems nice.
+He seems ~nice~ happy.
 
 ### Fiona Wachter
 ???
