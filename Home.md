@@ -7,7 +7,9 @@ Alles mögliche.
 ## NPCs
 
 ### Vargas Vallakovich
+<div style="float: left">
 [[https://i.redd.it/mbocfz5mdst81.png|width=100px]]
+</div>
 
 He seems ~nice~ happy.
 
