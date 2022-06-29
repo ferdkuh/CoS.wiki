@@ -5,7 +5,7 @@ Alles mögliche.
 - Beweise für Verschwörungen oder Häresie durch [Fiona Wachter](#fiona-wachter) für Baron [Vargas Vallakovich](#vargas-vallakovich) finden (200gp)
 
 ## Prophezeihung
-Karte           Info
+Karte      -    Info
 
 Bettler - 6     verwundeter Elf  - Schätze für dunkle ?? -Schwert aus Licht
 
