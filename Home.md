@@ -7,6 +7,7 @@ Alles mögliche.
 ## NPCs
 
 ### Vargas Vallakovich
+<img src="https://i.redd.it/mbocfz5mdst81.png" width="200">
 He seems ~nice~ happy.
 
 ### Fiona Wachter
