@@ -7,16 +7,15 @@ Alles mögliche.
 ## NPCs
 
 ### Vargas Vallakovich
+<!-- this is needed to float the text, if you don't need that just use:
+[[https://i.redd.it/mbocfz5mdst81.png|width=100px]]
+-->
 <img align="left" src="https://i.redd.it/mbocfz5mdst81.png" width="150">
 
 He seems ~nice~ happy.
 
+<!-- this is needed so that the following text is not also floated around the image. Not needed in simple case -->
 <br clear="left"/>
-
-<!--
-simpler version, but has text below image:
-[[https://i.redd.it/mbocfz5mdst81.png|width=100px]]
--->
 
 ### Fiona Wachter
 ???
